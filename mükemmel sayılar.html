@@ -1,0 +1,23 @@
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title> Mükemmel Sayılar </title>
+ </head>
+<body>
+<script>
+var sayilar = new Array();
+var sayi = prompt("Bir sayi giriniz.");
+var toplam =0;
+var eleman_sayisi;
+for(var i= 1; i<sayi; i++)				  
+	if (sayi %i==0)
+	toplam= toplam+i;
+	{				  
+	if(toplam==sayi)
+	document.write(sayi+ "<br>" + "Mükemmel sayıdır.");
+	else
+	document.write(sayi + "<br>" + "Mükemmel sayı değildir.");
+	}
+  </script>
+ </body>
+</html>
