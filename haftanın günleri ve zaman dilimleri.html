@@ -1,0 +1,30 @@
+<html>
+ <head>
+  <meta charset="UTF-8">
+   <title> haftanın günleri ve zaman dilimleri </title>
+ </head>
+<body>
+<script>
+var gun = [];
+var zaman = [];
+var devam;
+
+for (let i = 0; ; i++)
+{
+gun [i] = prompt("Lütfen günü yazınız.");
+zaman [i] = prompt("Lütfen zaman dilimini yazınız.");
+devam = prompt("Devam etmek ister misiniz?");
+
+if (devam == "hayır")
+ {
+ break;
+ }
+}
+document.write ("Tüm veriler:<br>");
+for (let i = 0; i < gun.length; i++)
+{
+document.write (gun[i] + " " + zaman[i] + "<br>");
+}
+  </script>
+ </body>
+</html>
