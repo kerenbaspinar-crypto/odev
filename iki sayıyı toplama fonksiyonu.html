@@ -1,0 +1,37 @@
+<html>
+<head>
+    <meta charset ="UTF-8">
+    <title> </title>
+</head>
+<body>
+
+  <input type="text" id="textbox1">
+  <br>
+  <input type="text" id="textbox2">
+  <br>
+  <button onclick="toplaTextBox()"> topla </button>
+
+  <p id="Sonuc"> Sonuc </p>
+
+<script>
+function topla(a, b)
+{
+var sonuc = a + b;
+    return sonuc;
+}
+function toplaTextBox()
+    {
+var sayi1 = parseInt(document.getElementById("textbox1").value);
+var sayi2 = parseInt(document.getElementById("textbox2").value);
+   
+    if(isNaN(sayi1) || isNaN(sayi2))
+    {
+    document.getElementById("Sonuc").innerHTML = "Lütfen her iki kutuyu da geçerli bir sayı giriniz.";
+    return;
+    }
+    var toplam = topla(sayi1, sayi2);
+    document.getElementById("Sonuc").innerHTML = "Sonuc: " + toplam;
+    }
+</script>
+</body>
+</html>
